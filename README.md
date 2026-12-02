@@ -8,11 +8,11 @@
 
 | Sélection des jeux | Configuration |
 |---|---|
-| ![Sélection](liste.png) | ![Configuration](config.png) |
+| ![Sélection](selection.png) | ![Configuration](configuration.png) |
 
 | Menu pause (touche HOME) | Fermeture |
 |---|---|
-| ![Pause](pause.png) | ![Fermeture](sortie.png) |
+| ![Pause](pause.png) | ![Fermeture](fermeture.png) |
 
 ## Ce qui change par rapport à GXGeo
 
