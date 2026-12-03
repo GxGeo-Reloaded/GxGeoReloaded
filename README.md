@@ -2,7 +2,7 @@
 
 # GxGeo Reloaded
 
-**Émulateur Neo Geo pour Nintendo Wii**, basé sur GXGeo (lui-même issu de GnGeo), avec une interface entièrement refaite, un meilleur confort de jeu et une meilleure compatibilité.
+**Émulateur Neo Geo pour Nintendo Wii**, basé sur GxGeo (lui-même issu de GnGeo), avec une interface entièrement refaite, un meilleur confort de jeu et une meilleure compatibilité.
 
 ## En images
 
@@ -14,7 +14,7 @@
 |---|---|
 | ![Pause](pause.png) | ![Fermeture](fermeture.png) |
 
-## Ce qui change par rapport à GXGeo
+## Ce qui change par rapport à GxGeo
 
 **Interface**
 - Page d'accueil et page de fin animées, avec musique
@@ -23,7 +23,7 @@
 - Français, anglais, espagnol, italien, allemand (fichiers texte modifiables)
 
 **Jeux**
-- Compatibilité élargie, y compris les gros jeux (KOF 98/99, Metal Slug 3…) avec le son
+- Compatibilité élargie, y compris les gros jeux (KOF 99, Metal Slug 3 & 4 …)
 - Chargement rapide, roms lisibles depuis la carte SD, un disque ou une clé USB
 - Ajout simple de versions alternatives ou décryptées par fichier `.rc`
 - Plus de messages d'erreur bloquants : les problèmes sont notés dans `erreur.txt`
@@ -40,10 +40,10 @@
 Les roms et le BIOS **ne sont pas fournis**.
 
 ## Crédits
-- **GxGeo Reloaded** : SJO
-- **GXGeo** : Matt Jeffery
+- **GxGeo Reloaded** : Stéphane Joffre
+- **GxGeo** : Matt Jeffery
 - **GnGeo** : Mathieu Péponas, Espinetes, Tatu Kilappa (port PPC), Ugenn
 - Starscream (Neill Corlett), Generator (James Ponder), Raze (Richard Mitton), Z80 du projet MAME, YM2610 (Tatsuyuki Satoh)
 
 ## Licence
-Dérivé de GnGeo, distribué sous licence **GNU GPL v2** (voir `COPYING`).
+Dérivé de GxGeo & GnGeo, distribué sous licence **GNU GPL v2** (voir `COPYING`).
