@@ -2,7 +2,7 @@
 
 # GxGeo Reloaded
 
-**Neo Geo emulator for the Nintendo Wii**, based on GxGeo (itself derived from GnGeo), with a fully redesigned interface, more comfortable play and better compatibility.
+**Neo Geo emulator for the Nintendo Wii, based on GxGeo (itself derived from GnGeo), with a fully redesigned interface, more comfortable play and 100% ROM compatibility.
 
 Current version: **R25**, tested on more than 150 games.
 
